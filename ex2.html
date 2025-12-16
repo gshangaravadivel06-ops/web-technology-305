@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LiftZone – CSS Styled Web Page</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+
+    <style>
+        /* ====== GLOBAL STYLES (Element Selector) ====== */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url("https://via.placeholder.com/1200x800?text=Fitness+Background");
+            background-size: cover;
+            background-attachment: fixed;
+            cursor: url("https://cur.cursors-4u.net/sports/spo-1/spo46.cur"), auto;
+            color: #ffffff;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            text-align: center;
+            color: #00ffd5;
+            text-decoration: underline;
+        }
+
+        /* ====== ID SELECTOR ====== */
+        #header {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* ====== CLASS SELECTOR ====== */
+        .module {
+            background-color: rgba(0, 0, 0, 0.75);
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid #00ffd5;
+            border-radius: 10px;
+            display: inline-block; /* Display Property */
+            width: 40%;
+            vertical-align: top;
+            box-sizing: border-box; /* Box Model */
+        }
+
+        /* ====== BACKGROUND IMAGE FOR SINGLE ELEMENT ====== */
+        .highlight {
+            background-image: url("https://via.placeholder.com/400x200?text=Workout+Zone");
+            background-size: cover;
+            color: yellow;
+            font-variant: small-caps;
+            padding: 15px;
+        }
+
+        /* ====== LINK STYLES ====== */
+        a {
+            color: #00ffd5;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        a:visited {
+            color: lightgreen;
+        }
+
+        /* ====== LAYERING USING POSITION & Z-INDEX ====== */
+        .badge {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            background-color: red;
+            padding: 8px;
+            border-radius: 50%;
+            font-size: 12px;
+            z-index: 5;
+        }
+
+        /* ====== TEXT WRAP ====== */
+        .wrap-text {
+            width: 200px;
+            border: 1px dashed white;
+            padding: 10px;
+            word-wrap: break-word;
+        }
+
+        /* ====== FOOTER ====== */
+        footer {
+            background-color: black;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header">
+        <h1>LiftZone – Smart Fitness & Wellness</h1>
+        <div class="badge">NEW</div>
+        <p style="text-align:center;">Train Smart • Eat Clean • Stay Strong</p>
+    </div>
+
+    <!-- MODULE 1 -->
+    <div class="module">
+        <h2>🏠 Home & Dashboard</h2>
+        <p class="wrap-text">
+            LiftZone helps users track workouts, calculate fitness metrics, and stay motivated every day.
+        </p>
+        <a href="#">Go to Dashboard</a>
+    </div>
+
+    <!-- MODULE 2 -->
+    <div class="module highlight">
+        <h2>💪 Workout Module</h2>
+        <p>
+            Beginner, Intermediate and Advanced workout plans with visual demos.
+        </p>
+        <a href="#">View Workouts</a>
+    </div>
+
+    <!-- MODULE 3 -->
+    <div class="module">
+        <h2>🥗 Diet & Nutrition</h2>
+        <p>
+            Personalized Veg & Non-Veg diet plans for bulking and cutting.
+        </p>
+        <a href="#">View Diet Plans</a>
+    </div>
+
+    <!-- MODULE 4 -->
+    <div class="module">
+        <h2>📊 Fitness Calculators</h2>
+        <p>
+            Calculate BMI, BMR, TDEE and Ideal Weight.
+        </p>
+        <a href="#">Open Calculators</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 LiftZone Fitness Platform | Designed using CSS
+    </footer>
+
+</body>
+</html>
